@@ -10,6 +10,10 @@ A one-page Power BI report on customers and sales, built with Microsoft's Advent
 - Average unit price discount by customer company
 - Summary figures for average order quantity, number of order lines and the largest order line
 
+![Bar chart of the ten largest customer orders. Action Bicycle Specialists is first at $119,961 and Metropolitan Bicycle Supply is second at $108,598](images/orders-by-customer.png)
+
+This chart is drawn from the data inside the report file. It isn't a screenshot of the report.
+
 ## Opening the report
 
 1. Download [project.pbix](project.pbix).
