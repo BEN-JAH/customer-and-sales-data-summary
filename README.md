@@ -16,7 +16,7 @@ This chart is drawn from the data inside the report file. It isn't a screenshot 
 
 ## Opening the report
 
-1. Download [project.pbix](project.pbix).
+1. Download [customer-and-sales-report.pbix](customer-and-sales-report.pbix).
 2. Open it in [Power BI Desktop](https://www.microsoft.com/en-us/power-platform/products/power-bi/desktop), which is free and runs on Windows.
 
 The report uses the customer, order header and order detail tables from the AdventureWorks `SalesLT` schema.
