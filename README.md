@@ -1,18 +1,19 @@
 # Customer and sales report
 
-A one-page Power BI report on customers and sales, built with Microsoft's AdventureWorks sample data.
+A two-page Power BI report on who buys, who sells and what sells, built with Microsoft's AdventureWorks sample data.
+
+![Overview page: total sales of $956.3K, a treemap of the 12 biggest customers, sales by salesperson, top 10 products and order value against units](images/overview.png)
+
+![Orders page: a table of every order and the customers with the biggest average discounts](images/orders.png)
 
 ## What the report shows
 
-- Average order quantity by customer company
-- Total quantity ordered by product
-- Average amount due by customer
-- Average unit price discount by customer company
-- Summary figures for average order quantity, number of order lines and the largest order line
+- 32 orders brought in $956,304, an average of $29,884 each
+- Action Bicycle Specialists is the biggest customer, at $119,961
+- One salesperson accounts for 60% of sales
+- Sports Store gets the biggest average discount, at 10%
 
-![Bar chart of the ten largest customer orders. Action Bicycle Specialists is first at $119,961 and Metropolitan Bicycle Supply is second at $108,598](images/orders-by-customer.png)
-
-This chart is drawn from the data inside the report file. It isn't a screenshot of the report.
+You can filter both pages by salesperson and customer.
 
 ## Opening the report
 
